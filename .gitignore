@@ -75,3 +75,18 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Generated Vitis platform directories
+/vitis_logic/AES_Platform/zynq_fsbl/
+/vitis_logic/AES_Platform/export/
+/vitis_logic/AES_Platform/hw/
+/vitis_logic/AES_Platform/boot/
+/vitis_logic/AES_Platform/build/
+
+# Generated BSP files
+**/*_bsp/
+**/libsrc/
+**/bsp/
+
+# Old Vitis workspace
+/vitis/
