@@ -9,6 +9,22 @@
 *.sdk/
 .Xil/
 
+
+# Vitis workspace metadata
+.peers.ini
+.repo.yaml
+compile_commands.json
+
+# Obsolete Vivado block design
+/Hardware_Encryption_Accelerator.srcs/sources_1/bd/HEA_design/
+
+# Obsolete VHDL controller
+/Hardware_Encryption_Accelerator.srcs/sources_1/new/control_flow.vhd
+
+# Obsolete HDL wrappers
+HEA_design_wrapper.vhd
+HEA_design_wrapper.v
+
 # Vivado generated files
 *.jou
 *.log
