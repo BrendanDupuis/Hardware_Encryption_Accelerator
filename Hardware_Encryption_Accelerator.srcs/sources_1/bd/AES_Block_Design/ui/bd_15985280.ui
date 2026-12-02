@@ -1,0 +1,33 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.627578",
+   "Default View_TopLeft":"0,-570",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 5 -x 1590 -y -100 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 5 -x 1590 -y -70 -defaultsOSRD
+preplace port buttons -pg 1 -lvl 5 -x 1590 -y -40 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 680 -y -50 -defaultsOSRD
+preplace inst Button_Connect -pg 1 -lvl 1 -x 150 -y -230 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 4 -x 1400 -y -220 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 3 -x 1070 -y -180 -defaultsOSRD
+preplace inst UART_Comms_0 -pg 1 -lvl 1 -x 150 -y -380 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 4 10 -50 460 50 890 -280 1260
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 2 1 900 -200n
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 0 4 20 -130 290 -290 NJ -290 1250
+preplace netloc axi_gpio_0_GPIO 1 1 4 260J -380 NJ -380 NJ -380 1560J
+preplace netloc processing_system7_0_DDR 1 2 3 880J -80 N -80 1570
+preplace netloc processing_system7_0_FIXED_IO 1 2 3 NJ -70 N -70 N
+preplace netloc processing_system7_0_M_AXI_GP0 1 2 2 870J -300 NJ
+preplace netloc ps7_0_axi_periph_M01_AXI 1 0 5 30 -140 280J -360 NJ -360 NJ -360 1550
+preplace netloc ps7_0_axi_periph_M00_AXI 1 0 5 40 -150 270J -370 NJ -370 NJ -370 1540
+levelinfo -pg 1 -10 150 680 1070 1400 1590
+pagesize -pg 1 -db -bbox -sgen -30 -460 1700 210
+"
+}
+{
+   "da_axi4_cnt":"3",
+   "da_board_cnt":"1",
+   "da_ps7_cnt":"1"
+}

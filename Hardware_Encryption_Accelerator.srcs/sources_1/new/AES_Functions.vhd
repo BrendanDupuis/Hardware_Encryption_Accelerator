@@ -46,15 +46,15 @@ package body AES_Functions is
     --Shift == left shift with loop around
     variable next_state : block_t;
     begin
-    next_state(127 downto 96) := state(127 downto 120) & state(87 downto 80) & state(47 downto 40) & state(7 downto 0);
-    next_state(95 downto 64) := state(95 downto 88) & state(55 downto 48) & state(15 downto 8) & state(103 downto 96);
-    next_state(63 downto 32) := state(63 downto 56) & state(23 downto 16) & state(111 downto 104) & state(71 downto 64); 
-    next_state(31 downto 0) := state(31 downto 24) & state(119 downto 112) & state(79 downto 72) & state(39 downto 32);
-    return next_state;
+        next_state(127 downto 96) := state(127 downto 120) & state(87 downto 80) & state(47 downto 40) & state(7 downto 0);
+        next_state(95 downto 64) := state(95 downto 88) & state(55 downto 48) & state(15 downto 8) & state(103 downto 96);
+        next_state(63 downto 32) := state(63 downto 56) & state(23 downto 16) & state(111 downto 104) & state(71 downto 64); 
+        next_state(31 downto 0) := state(31 downto 24) & state(119 downto 112) & state(79 downto 72) & state(39 downto 32);
+        return next_state;
     end function;
     
-    function xtime2(b : std_logic_vector(7 downto 0)) return std_logic_vector(7 downto 0) is
-    variable result : std_logic_vector(7 downto 0);
+    function xtime2(b : byte_t) return byte_t is
+    variable result : byte_t;
     begin
         result := b(6 downto 0) & '0';
         if(b(7) = '1') then
@@ -63,7 +63,7 @@ package body AES_Functions is
         return result;
     end function;
     
-    function xtime3(b : std_logic_vector(7 downto 0)) return std_logic_vector(7 downto 0) is
+    function xtime3(b : byte_t) return byte_t is
     begin  
         return xtime2(b) XOR b;
     end function;

@@ -89,7 +89,7 @@ begin
                     --xor message_in(proper bits) w/ keystream block
                     if blocks_sent < total_blocks then
                         --send another block
-                        counter_block <= (nonce & std_logic_vector(to_unsigned(blocks_sent,32)));
+                        counter_block <= (saved_nonce & std_logic_vector(to_unsigned(blocks_sent,32)));
                         valid_in <= '1';
                         blocks_sent <= blocks_sent+1;
                     end if;
