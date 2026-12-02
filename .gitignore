@@ -1,50 +1,77 @@
 # Vivado generated directories
-.Xil/
 *.cache/
-*.runs/
-*.sim/
 *.gen/
 *.hw/
 *.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+*.sdk/
+.Xil/
 
 # Vivado generated files
 *.jou
 *.log
 *.str
-*.backup.jou
-*.backup.log
-
-# Generated FPGA outputs
-*.bit
-*.bin
-*.ltx
 *.dcp
-
-# Simulation files
+*.bit
+*.ltx
 *.wdb
 *.wcfg
-*.vcd
-*.vpd
-*.fst
-xsim.dir/
-webtalk/
-*.wlf
+*.pb
+*.rpt
+*.backup
+*.zip
+
+# Old exported hardware files
+*.xsa
+
+# Keep final exported hardware
+!/UART_wrapper.xsa
+
+# Old Vitis workspace
+/vitis/
+
+# Vitis generated directories
+**/build/
+**/Debug/
+**/Release/
+**/.metadata/
+**/.theia/
+**/.Xil/
+**/.cache/
+**/.settings/
+**/_ide/
+**/export/
+**/logs/
+**/bsp/
+
+# Vitis generated files
+*.elf
+*.o
+*.obj
+*.d
+*.a
+*.map
+*.bin
+
+**/boot/c
+
+
+# Workspace configuration files
+.theia/
+.lock
+.peers
+.repo
+/logs/
 
 # Temporary files
 *.tmp
 *.bak
 *.swp
 *~
+
+# Operating system files
 .DS_Store
 Thumbs.db
-
-# IDE settings
-.vscode/
-.idea/
-
-# Keep project source files
-!*.vhd
-!*.vhdl
-!*.xdc
-!*.tcl
-!*.md
+desktop.ini
